@@ -1,8 +1,8 @@
 {
-    "versionCode":  11,
-    "versionName":  "2.4",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.4-b11/PdsMobile-v2.4.apk",
-    "sha256":  "a3713c121fd6662404650b4f3fda00e1bf0685d2ff6df15743f6e78be292c68b",
-    "releaseNotes":  "Fixed portal sidebar interaction: side menu now stays collapsed as an on-demand drawer (open via Menu icon), prevented focus bounce back to sidebar on tap, and fixed touch/pan/zoom on portal buttons and inputs.",
-    "publishedAt":  "2026-12-02T06:33:29Z"
+    "versionCode":  12,
+    "versionName":  "2.5",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.5-b12/PdsMobile-v2.5.apk",
+    "sha256":  "80aa8d5be16ec8428d5762764eff9f40d1e62e83cd3aa42262f0698bcb787fd5",
+    "releaseNotes":  "v2.5: Prevent dialog overlay cleanup from hiding APEX radio/checkbox labels \u0026 controls; expand Debug snapshot to inspect payment dialog radios/selects/buttons.",
+    "publishedAt":  "2026-12-02T10:42:59Z"
 }
