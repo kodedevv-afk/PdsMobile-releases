@@ -1,8 +1,8 @@
 {
-    "versionCode":  9,
-    "versionName":  "2.2",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.2-b9/PdsMobile-v2.2.apk",
-    "sha256":  "b605841cd9babafa13ede490a206f4d96d6147032370b5e587af96b9d4a0ce0e",
-    "releaseNotes":  "v2.2: elementsFromPoint live blocker removal, multi-dialog fix, WebView debugging + 1-tap Debug Snapshot (/debug).",
-    "publishedAt":  "2026-12-02T05:23:46Z"
+    "versionCode":  10,
+    "versionName":  "2.3",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.3-b10/PdsMobile-v2.3.apk",
+    "sha256":  "a2a693d446c7003857f4e9c438e0807ac81e046ce82639331c2db333e76ae7c7",
+    "releaseNotes":  "v2.3: PC Desktop view by default, pinch-to-zoom + zoom buttons, portal click \u0026 popup window fixes, and auto-save all ZINARA PDFs/prints/downloads to Downloads/ZINARA.",
+    "publishedAt":  "2026-12-02T05:37:48Z"
 }
