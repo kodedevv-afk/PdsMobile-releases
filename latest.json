@@ -1,8 +1,8 @@
 {
-    "versionCode":  10,
-    "versionName":  "2.3",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.3-b10/PdsMobile-v2.3.apk",
-    "sha256":  "a2a693d446c7003857f4e9c438e0807ac81e046ce82639331c2db333e76ae7c7",
-    "releaseNotes":  "v2.3: PC Desktop view by default, pinch-to-zoom + zoom buttons, portal click \u0026 popup window fixes, and auto-save all ZINARA PDFs/prints/downloads to Downloads/ZINARA.",
-    "publishedAt":  "2026-12-02T05:37:48Z"
+    "versionCode":  11,
+    "versionName":  "2.4",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.4-b11/PdsMobile-v2.4.apk",
+    "sha256":  "a3713c121fd6662404650b4f3fda00e1bf0685d2ff6df15743f6e78be292c68b",
+    "releaseNotes":  "Fixed portal sidebar interaction: side menu now stays collapsed as an on-demand drawer (open via Menu icon), prevented focus bounce back to sidebar on tap, and fixed touch/pan/zoom on portal buttons and inputs.",
+    "publishedAt":  "2026-12-02T06:33:29Z"
 }
