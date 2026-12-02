@@ -1,8 +1,8 @@
 {
-    "versionCode":  8,
-    "versionName":  "2.1",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.1-b8/PdsMobile-v2.1.apk",
-    "sha256":  "fe22b6eff378aee02aabe092a10f2294c555358a0b6188dc267ef420233f03d6",
-    "releaseNotes":  "Fixed ZINARA popup overlay blocker \u0026 keyboard input, added GitHub Releases OTA updater and Wi-Fi APK push.",
-    "publishedAt":  "2026-12-02T00:25:09Z"
+    "versionCode":  9,
+    "versionName":  "2.2",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.2-b9/PdsMobile-v2.2.apk",
+    "sha256":  "b605841cd9babafa13ede490a206f4d96d6147032370b5e587af96b9d4a0ce0e",
+    "releaseNotes":  "v2.2: elementsFromPoint live blocker removal, multi-dialog fix, WebView debugging + 1-tap Debug Snapshot (/debug).",
+    "publishedAt":  "2026-12-02T05:23:46Z"
 }
