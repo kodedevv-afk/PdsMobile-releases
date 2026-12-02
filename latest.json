@@ -1,8 +1,8 @@
 {
-    "versionCode":  12,
-    "versionName":  "2.5",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.5-b12/PdsMobile-v2.5.apk",
-    "sha256":  "80aa8d5be16ec8428d5762764eff9f40d1e62e83cd3aa42262f0698bcb787fd5",
-    "releaseNotes":  "v2.5: Prevent dialog overlay cleanup from hiding APEX radio/checkbox labels \u0026 controls; expand Debug snapshot to inspect payment dialog radios/selects/buttons.",
-    "publishedAt":  "2026-12-02T10:42:59Z"
+    "versionCode":  13,
+    "versionName":  "2.6",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.6-b13/PdsMobile-v2.6.apk",
+    "sha256":  "ac543f879c6bc46d84eae3b3cb3b1c1945268723e2ccca4ec07dcb9faab81264",
+    "releaseNotes":  "v2.6: Make Row 2 toolbar horizontally scrollable so Debug is reachable on narrow screens; expand Debug snapshot to inspect dialog text inputs, regions, role flags, and any hidden Cash elements.",
+    "publishedAt":  "2026-12-02T13:16:16Z"
 }
