@@ -1,8 +1,8 @@
 {
-    "versionCode":  13,
-    "versionName":  "2.6",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.6-b13/PdsMobile-v2.6.apk",
-    "sha256":  "ac543f879c6bc46d84eae3b3cb3b1c1945268723e2ccca4ec07dcb9faab81264",
-    "releaseNotes":  "v2.6: Make Row 2 toolbar horizontally scrollable so Debug is reachable on narrow screens; expand Debug snapshot to inspect dialog text inputs, regions, role flags, and any hidden Cash elements.",
-    "publishedAt":  "2026-12-02T13:16:16Z"
+    "versionCode":  14,
+    "versionName":  "2.7",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.7-b14/PdsMobile-v2.7.apk",
+    "sha256":  "35bf7d89bf1c0cb94d141fe1abbebad9f2193b6aa08f335e4771edb99ffb8694",
+    "releaseNotes":  "v2.7: Add AES-256-GCM encrypted Save Password prompt, auto-fill, and multi-account switcher on ZINARA Login.",
+    "publishedAt":  "2026-12-02T20:05:14Z"
 }
