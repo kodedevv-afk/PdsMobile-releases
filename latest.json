@@ -1,8 +1,8 @@
 {
-    "versionCode":  16,
-    "versionName":  "2.9",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.9-b16/PdsMobile-v2.9.apk",
-    "sha256":  "5254480d22730439a4fc79e24036b2be994ab7e1291754a51e56d40f7a0c2209",
-    "releaseNotes":  "v2.9: Registration-number PDF naming, always-on ZimSwitch POS state, hidden replay switch (long-press debug button), and shareable trace log recorder.",
-    "publishedAt":  "2026-12-23T09:26:28Z"
+    "versionCode":  17,
+    "versionName":  "2.10",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.10-b17/PdsMobile-v2.10.apk",
+    "sha256":  "5a5d2c438d29f9cafc6673ca84d0582b2d95f0628df4436d3e5818d6b115623f",
+    "releaseNotes":  "v2.10: Fix ZimSwitch pdsCmd 14 identifierType (Card default + live HUD cycler), add Meth:Blank/Any HUD toggle, keep hidden long-press replay unlock and shareable trace log.",
+    "publishedAt":  "2026-12-23T22:17:52Z"
 }
