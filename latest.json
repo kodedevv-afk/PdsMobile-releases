@@ -1,8 +1,8 @@
 {
-    "versionCode":  15,
-    "versionName":  "2.8",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.8-b15/PdsMobile-v2.8.apk",
-    "sha256":  "03555b405161da8bc6f22961bdfccc15f2f5fcea31fb836a8644a11dcbcfafcb",
-    "releaseNotes":  "v2.8: Per-device workstation identity, ZimSwitch POS classification \u0026 object payload fix, full portal copy/paste + clipboard buttons, editable DEV/UAT portal launch, and 1-tap page refresh.",
-    "publishedAt":  "2026-12-17T09:53:19Z"
+    "versionCode":  16,
+    "versionName":  "2.9",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.9-b16/PdsMobile-v2.9.apk",
+    "sha256":  "5254480d22730439a4fc79e24036b2be994ab7e1291754a51e56d40f7a0c2209",
+    "releaseNotes":  "v2.9: Registration-number PDF naming, always-on ZimSwitch POS state, hidden replay switch (long-press debug button), and shareable trace log recorder.",
+    "publishedAt":  "2026-12-23T09:26:28Z"
 }
