@@ -1,8 +1,8 @@
 {
-    "versionCode":  17,
-    "versionName":  "2.10",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.10-b17/PdsMobile-v2.10.apk",
-    "sha256":  "5a5d2c438d29f9cafc6673ca84d0582b2d95f0628df4436d3e5818d6b115623f",
-    "releaseNotes":  "v2.10: Fix ZimSwitch pdsCmd 14 identifierType (Card default + live HUD cycler), add Meth:Blank/Any HUD toggle, keep hidden long-press replay unlock and shareable trace log.",
-    "publishedAt":  "2026-12-23T22:17:52Z"
+    "versionCode":  18,
+    "versionName":  "2.11",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.11-b18/PdsMobile-v2.11.apk",
+    "sha256":  "53dc43a118927990d43416e350a08e1926b2c9ea7a84d9486c9c42470e91f6ec",
+    "releaseNotes":  "v2.11 (b18): Block-align ZimSwitch iccData (default Base64 AAAAAAAAAAAAAAAAAAAAAA==), add live [Icc:...] and [Ident:...] HUD cyclers, and exclude ALT_CURRENCY from HUD curr= readout.",
+    "publishedAt":  "2026-12-23T22:47:36Z"
 }
