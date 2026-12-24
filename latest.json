@@ -1,8 +1,8 @@
 {
-    "versionCode":  18,
-    "versionName":  "2.11",
-    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.11-b18/PdsMobile-v2.11.apk",
-    "sha256":  "53dc43a118927990d43416e350a08e1926b2c9ea7a84d9486c9c42470e91f6ec",
-    "releaseNotes":  "v2.11 (b18): Block-align ZimSwitch iccData (default Base64 AAAAAAAAAAAAAAAAAAAAAA==), add live [Icc:...] and [Ident:...] HUD cyclers, and exclude ALT_CURRENCY from HUD curr= readout.",
-    "publishedAt":  "2026-12-23T22:47:36Z"
+    "versionCode":  19,
+    "versionName":  "2.12",
+    "apkUrl":  "https://github.com/kodedevv-afk/PdsMobile-releases/releases/download/v2.12-b19/PdsMobile-v2.12.apk",
+    "sha256":  "53f8487e53b95540743efd4f26a35b46123331f885a5552e297c703349c432b5",
+    "releaseNotes":  "v2.12 (b19): Replace placeholder POS fields with verified PosPaymentBase v5.2 ZimSwitch handshake (3DES-CBC EMV iccData with TDesCryptoKey/Vector, ISO-0 PIN block iPVV, Card/PAN/SIMPOSID/expiry).",
+    "publishedAt":  "2026-12-24T10:38:37Z"
 }
